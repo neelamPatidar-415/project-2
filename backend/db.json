@@ -1,0 +1,80 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "Johnson Smith",
+      "email": "emily.johnson@x.dummyjson.com",
+      "password": "stringfdasjiehwin",
+      "isAdmin": true,
+      "cart": []
+    },
+    {
+      "id": "pSRgOgck8k0-XDTA4E7JL",
+      "username": "nailu",
+      "email": "nailu",
+      "password": "nailu",
+      "isAdmin": true,
+      "cart": [
+        {
+          "productId": "y57Uhlr_cnUZ_yZhMc8Rr",
+          "quantity": 6
+        },
+        {
+          "productId": "LUAcb3Z9bkS21FHEpPZuS",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "H3sC9kl9dQZANjB-X3tQK",
+      "username": "hey ",
+      "email": "hey ",
+      "password": "heyyy",
+      "isAdmin": false,
+      "cart": [
+        {
+          "productId": "1",
+          "quantity": 13
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "Essence Mascara Lash Princess ( Aesthetic)",
+      "price": "92",
+      "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+      "category": "beautiful coat ",
+      "image": "https://imgs.search.brave.com/LQEYFmwwXKC8H18mCwQVGU1jXjUNuLRIZbVCx8x-O-0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wbHVz/LnVuc3BsYXNoLmNv/bS9wcmVtaXVtX3Bo/b3RvLTE2NzQ3MTkx/NDQ1NzAtMDcyOGZh/ZjE0Zjk2P2ZtPWpw/ZyZxPTYwJnc9MzAw/MCZpeGxpYj1yYi00/LjEuMCZpeGlkPU0z/d3hNakEzZkRCOE1I/eHpaV0Z5WTJoOE1Y/eDhZMjloZEh4bGJu/d3dmSHd3Zkh4OE1B/PT0",
+      "cart": []
+    },
+    {
+      "id": "y57Uhlr_cnUZ_yZhMc8Rr",
+      "image": "https://imgs.search.brave.com/9IVd7vvJnp20wdAqMcH8MN2vpeAb83XQ469S1KtzjGE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvOTAy/NDczMTY0L3Bob3Rv/L3dvbWFuLXdlYXJp/bmctZWxlZ2FudC1i/b290cy5qcGc_cz02/MTJ4NjEyJnc9MCZr/PTIwJmM9dHZfdE5L/Q3VLR2ROUWI1cEtC/LWMwOEtGNDFMWkYt/YWxDSDRDR25KY0df/WT0",
+      "cart": [],
+      "title": "here we go ",
+      "price": "50000",
+      "description": "",
+      "category": ""
+    },
+    {
+      "id": "VAVLQVzkxVOv2TumMoks0",
+      "image": "https://www.travelportland.com/culture/food/",
+      "title": "",
+      "price": "",
+      "description": "",
+      "category": "",
+      "cart": []
+    },
+    {
+      "id": "LUAcb3Z9bkS21FHEpPZuS",
+      "image": "https://imgs.search.brave.com/sgltwrdy3uM4t550u6_kN5JUUQj9q96LM32ittgyOgo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTM3/NzYyMDk3OS9waG90/by9hLXBvcnRyYWl0/LW9mLWFzaWFuLWZl/bWFsZS10ZWVuYWdl/ci5qcGc_cz02MTJ4/NjEyJnc9MCZrPTIw/JmM9ODRDODFrVHNi/QXRodXhsTU56UHdr/TkZ3eFJJNlg0THAy/WUFIb1k4WW1yZz0",
+      "title": "pata nhi ",
+      "price": "100",
+      "description": "pata nhi he bola na ... arey ha bbaba",
+      "category": "ha shayad pata nhi ",
+      "cart": []
+    }
+  ]
+}
